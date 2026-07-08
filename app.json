@@ -1,0 +1,32 @@
+{
+    "id": "3b7d1334-b4b6-42d7-82db-a3d39ee7d46d",
+    "name": "Shortcut4 Required",
+    "publisher": "AVT",
+    "version": "1.0.0.0",
+    "brief": "WO-001940 - Require Reason Code (Shortcut Dim 4) on Sales Invoices",
+    "description": "Class Valuation (WO-001940 / SDD01): Requires Shortcut Dimension 4 (Reason Code) on every line of a sales invoice. Blocks release and posting with a popup listing any line(s) missing a Reason Code.",
+    "privacyStatement": "",
+    "EULA": "",
+    "help": "",
+    "url": "",
+    "logo": "",
+    "dependencies": [],
+    "screenshots": [],
+    "platform": "1.0.0.0",
+    "application": "28.0.0.0",
+    "idRanges": [
+        {
+            "from": 50100,
+            "to": 50149
+        }
+    ],
+    "resourceExposurePolicy": {
+        "allowDebugging": true,
+        "allowDownloadingSource": true,
+        "includeSourceInSymbolFile": true
+    },
+    "runtime": "17.0",
+    "features": [
+        "NoImplicitWith"
+    ]
+}

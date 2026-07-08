@@ -1,0 +1,34 @@
+{
+    "configurations": [
+        {
+            "name": "AL: Generated Attach request",
+            "request": "attach",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "SB-TST_ClassValuation_20260526",
+            "sessionId": 72879,
+            "breakOnNext": "WebClient",
+            "breakOnError": "ExcludeTry",
+            "tenant": "c06f0346-070f-4b05-957f-961ad68d79c1"
+        },
+        {
+            "name": "AL: Generated Snapshot request",
+            "request": "snapshotInitialize",
+            "type": "al",
+            "environmentType": "Production",
+            "environmentName": "PR-Town_Supply_Company",
+            "sessionId": 116808,
+            "breakOnNext": "WebClient",
+            "executionContext": "DebugAndProfile",
+            "tenant": "175480f3-ab51-44ac-9e4f-2f13bac3ec69"
+        },
+        {
+            "name": "AL: Generated Download Symbols request",
+            "request": "launch",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "SB-TST_ClassValuation_20260526",
+            "tenant": "c06f0346-070f-4b05-957f-961ad68d79c1"
+        }
+    ]
+}
